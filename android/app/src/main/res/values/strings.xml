@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clucklane Dash</string>
+
+    <string name="app_title">CLUCKLANE DASH</string>
+    <string name="splash_subtitle">TWO PRESSES. ONE LANE.</string>
+    <string name="splash_loading">LOADING...</string>
+
+    <string name="menu_tagline">LAUNCH THE RUNNER · LAND THE LANE</string>
+    <string name="menu_hint">THREE PRESSES PER HOP</string>
+    <string name="menu_disclaimer">FOR ENTERTAINMENT ONLY · NO REAL PRIZES · 18+</string>
+    <string name="play">PLAY</string>
+    <string name="rules">RULES</string>
+    <string name="collection">COLLECTION</string>
+    <string name="settings">SETTINGS</string>
+    <string name="menu">MENU</string>
+
+    <string name="stat_best_lane">BEST LANE</string>
+    <string name="stat_stamps">STAMPS</string>
+    <string name="stat_runs">RUNS</string>
+    <string name="stat_score">SCORE</string>
+    <string name="stat_hops">HOPS</string>
+    <string name="stat_power">POWER</string>
+    <string name="stat_angle">ANGLE</string>
+    <string name="stat_banked">BANKED</string>
+    <string name="value_pending">-</string>
+
+    <string name="game_cycle">CYCLE %1$d/%2$d</string>
+    <string name="game_hint">PRESS TO LOCK POWER, THEN ANGLE</string>
+    <string name="game_go">GO</string>
+    <string name="state_power">POWER STAGE</string>
+    <string name="state_angle">ANGLE STAGE</string>
+    <string name="state_launch">LAUNCH READY</string>
+    <string name="state_busy">RUNNER IN THE AIR</string>
+    <string name="score_chip">+%1$d</string>
+    <string name="score_live">SCORE %1$d</string>
+
+    <string name="cd_pause">PAUSE THE RUN</string>
+    <string name="cd_runner">THE FARM RUNNER</string>
+    <string name="cd_plank">SPRING PLANK</string>
+    <string name="cd_stamp_plank">PLANK WITH A ROUTE STAMP</string>
+    <string name="cd_safe_plank">PLANK WITH A SAFE MARKER</string>
+    <string name="cd_feather">DOWN FEATHER HELD</string>
+    <string name="cd_badge">CLUCKLANE BADGE</string>
+    <string name="cd_stamp">ROUTE STAMP</string>
+
+    <string name="pause_title">RUN PAUSED</string>
+    <string name="pause_body">THE LANE WAITS FOR YOU.</string>
+    <string name="resume">RESUME</string>
+
+    <string name="result_off_lane">OFF THE LANE</string>
+    <string name="result_banked">LANE BANKED</string>
+    <string name="result_faded">DAYLIGHT FADED</string>
+    <string name="result_new_best">NEW BEST LANE</string>
+    <string name="result_empty">NO POINTS ON THIS LANE · THE NEXT ONE IS FRESH</string>
+    <string name="play_again">PLAY AGAIN</string>
+
+    <string name="rules_title">RULES</string>
+    <string name="rule_index">%1$d</string>
+    <string name="rule_one">PRESS THE BIG BUTTON TO WAKE THE POWER BAR, THEN PRESS IT TO LOCK THE POWER.</string>
+    <string name="rule_two">PRESS ONCE MORE TO LOCK THE ANGLE ARC BETWEEN 25 AND 70 DEGREES.</string>
+    <string name="rule_three">ONE MORE PRESS FLINGS THE RUNNER. LAND ON A PLANK OR THE RUN ENDS.</string>
+    <string name="rule_four">SAGE MARKERS BANK YOUR SCORE AND RESET THE CYCLE. FOUR HOPS WITHOUT ONE RESHUFFLES THE LANE AND COSTS THE UNBANKED POINTS.</string>
+    <string name="rule_five">THREE ROUTE STAMPS EARN ONE DOWN FEATHER, AND A FEATHER SAVES ONE BAD LANDING.</string>
+
+    <string name="collection_title">ROUTE BOOK</string>
+    <string name="collection_empty">THE ROUTE BOOK IS EMPTY · FINISH A LANE TO INK IT</string>
+    <string name="collection_not_stamped">NOT STAMPED YET</string>
+    <string name="collection_count">%1$d</string>
+    <string name="stamp_red_barn">RED BARN</string>
+    <string name="stamp_mill_creek">MILL CREEK</string>
+    <string name="stamp_hay_row">HAY ROW</string>
+    <string name="stamp_dusk_fence">DUSK FENCE</string>
+    <string name="stamp_lane_end">LANE END</string>
+
+    <string name="settings_title">SETTINGS</string>
+    <string name="settings_sweep">SWEEP SPEED</string>
+    <string name="settings_sweep_hint">HOW FAST THE POWER AND ANGLE SWEEPS MOVE</string>
+    <string name="speed_slow">SLOW</string>
+    <string name="speed_normal">NORMAL</string>
+    <string name="speed_fast">FAST</string>
+    <string name="settings_aim">AIM GUIDE</string>
+    <string name="settings_aim_hint">SHOW THE LANDING ARC BEFORE THE LAUNCH</string>
+    <string name="settings_reset">RESET ROUTE BOOK</string>
+    <string name="reset_body">THIS CLEARS EVERY STAMP, THE BEST LANE AND THE RUN COUNT.</string>
+    <string name="reset_confirm">RESET</string>
+    <string name="reset_keep">KEEP</string>
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+</resources>
